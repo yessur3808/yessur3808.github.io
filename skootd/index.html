@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c10">
+  <title>Join the Skootd beta</title>
+  <meta name="description" content="Spot cars and motorbikes, check their value and build your garage. Find beta access for Android and iPhone.">
+  <link rel="canonical" href="https://yessur3808.github.io/skootd/">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yessur3808.github.io/skootd/">
+  <meta property="og:title" content="Join the Skootd beta">
+  <meta property="og:description" content="Spot cars and motorbikes, check their value and build your garage. Check beta availability for Android and iPhone.">
+  <meta property="og:image" content="https://yessur3808.github.io/skootd/icon.png">
+  <meta property="og:image:alt" content="Skootd’s winking car">
+  <style>
+    :root { color-scheme: dark; --mint: #00ead2; --muted: #b3c1ca; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh;
+      background: radial-gradient(ellipse 38rem 26rem at 50% 0, #0b2c2e, transparent), #080c10;
+      color: #f6fafb; font: 1rem/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(100% - 2rem, 31rem); margin: 0 auto; padding: clamp(1.6rem, 6vh, 4rem) 0 1.5rem; }
+    header { margin: 0 .3rem 1.55rem; }
+    img { display: block; border-radius: 23%; margin-bottom: 1rem; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(1.85rem, 8vw, 2.65rem); letter-spacing: -.055em; line-height: 1.1; }
+    h2 { font-size: 1.3rem; letter-spacing: -.035em; }
+    p { margin-top: .5rem; color: var(--muted); }
+    section { background: #131a20; border: 1px solid #293239; border-radius: 1.3rem; padding: clamp(1rem, 5vw, 1.4rem); }
+    section + section { margin-top: .85rem; }
+    .row { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1rem; justify-content: space-between; }
+    .status { font-size: .83rem; font-weight: 600; color: var(--muted); }
+    .open { color: var(--mint); }
+    .open::before { content: ""; display: inline-block; vertical-align: .07em; background: currentColor; border-radius: 50%; width: .5rem; height: .5rem; margin-right: .4rem; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:focus-visible { outline: .18rem solid white; outline-offset: .2rem; }
+    .step { display: flex; align-items: center; gap: .65rem; min-height: 3.45rem; padding: .7rem .9rem;
+      margin-top: .7rem; text-decoration: none; font-weight: 650; border-radius: .85rem; background: #233039; }
+    .first { color: #041717; background: var(--mint); margin-top: 1.1rem; }
+    .step span { display: grid; place-items: center; width: 1.55rem; height: 1.55rem; flex: none;
+      border: 1px solid currentColor; border-radius: 50%; font-size: .85rem; }
+    .step::after { content: "↗"; margin-left: auto; font-size: 1.2rem; }
+    .step:hover { filter: brightness(1.12); }
+    .check { display: inline-flex; align-items: center; min-height: 2.75rem; margin: .3rem 0 -.5rem; font-weight: 600; }
+    footer { padding: 1rem 0; text-align: center; font-size: .83rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icon.png" width="64" height="64" alt="">
+      <h1>Join the Skootd beta</h1>
+      <p>Spot cars and motorbikes, check their value and build your garage.</p>
+    </header>
+    <section aria-labelledby="android">
+      <div class="row">
+        <h2 id="android">Android</h2>
+        <span class="status open">Open to testers</span>
+      </div>
+      <p>Use the same Google account for both steps. Join the group, then come back here for step 2.</p>
+      <a class="step first" href="https://groups.google.com/g/skootd-android-testers/about" target="_blank" rel="noopener noreferrer"><span>1</span>Join the tester group</a>
+      <a class="step" href="https://play.google.com/apps/testing/app.waink.mobile"><span>2</span>Join the beta on Google Play</a>
+    </section>
+    <section aria-labelledby="ios">
+      <div class="row">
+        <h2 id="ios">iPhone</h2>
+        <span class="status">TestFlight</span>
+      </div>
+      <p>TestFlight may show “Not Found” until Apple approves external testing. If that happens, check back here later.</p>
+      <a class="check" href="https://testflight.apple.com/join/NTJZ3JtM">Check TestFlight availability ↗</a>
+    </section>
+    <footer>Skootd &nbsp; · &nbsp; 18+ &nbsp; · &nbsp; <a href="privacy/">Privacy policy</a></footer>
+  </main>
+</body>
+</html>
